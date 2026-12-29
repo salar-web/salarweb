@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SalarWeb code mark">
+  <rect x="2" y="2" width="60" height="60" rx="17" fill="#14171c" stroke="#343b45" stroke-width="2"/>
+  <path d="M23 20 12 32l11 12M41 20l11 12-11 12" fill="none" stroke="#f0705f" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M36 17 28 47" fill="none" stroke="#f5f5f4" stroke-width="5.2" stroke-linecap="round"/>
+  <path d="m46 43 .3 12.7 3.4-3.4 2.8 6 3.1-1.5-2.9-5.8 4.5-.2z" fill="#e0a44f" stroke="#14171c" stroke-width="1.7" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,12 @@
+{
+  "name": "salarweb-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Trilingual personal portfolio for SalarWeb built with HTML and Tailwind CSS",
+  "scripts": {
+    "build:css": "tailwindcss -c ./tailwind.config.js -i ./tailwind.input.css -o /tmp/salarweb-tailwind.css --minify && python3 ./inline-tailwind.py"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.17"
+  }
+}
